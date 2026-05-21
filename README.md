@@ -6,7 +6,7 @@ library across multiple acquisitions and conversions and want it tidy.
 
 > 📚 This audits a library you already have on disk. It does NOT download
 > audiobooks, monitor for new releases, or remove DRM. For release monitoring,
-> see [audible-series-monitor](https://github.com/Booboogotrizz/audible-series-monitor).
+> see [audible-series-monitor](https://github.com/rngauf/audible-series-monitor).
 
 ## What it finds
 
