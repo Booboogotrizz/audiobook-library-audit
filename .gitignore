@@ -1,0 +1,5 @@
+audit-report.md
+audiobook-audit.md
+*.log
+.DS_Store
+Thumbs.db
